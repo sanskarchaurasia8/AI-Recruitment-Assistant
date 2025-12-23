@@ -24,11 +24,11 @@ export const aiToolsList = [
         path:'/ai-tools/ai-roadmap-agent'
     },
     {
-        name:'Cover Letter Generator',
-        description:'Write a Cover Letter',
+        name:'Resume Builder',
+        description:'Write a ATS friendly Resume',
         icon:'/cover.png',
         button:'Create Now',
-        path:'/cover-letter-generator'
+        path:'/ai-tools/resume-generator'
     }
 ];
 function AiTools() {
